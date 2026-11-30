@@ -1,6 +1,7 @@
 # Polynomials whose squares have few terms: an O(√k) construction for the Erdős–Rényi problem
 
 **Author:** Mahmoud Elgamal
+
 **Paper:** [elgamal-sparse-squares.pdf](elgamal-sparse-squares.pdf)
 
 ## Main result
