@@ -2,7 +2,7 @@
 
 **Author:** Mahmoud Elgamal
 
-**Paper:** [elgamal-sparse-squares.pdf](elgamal-sparse-squares.pdf)
+**Paper:** [Elgamal-sparse-squares.pdf](Elgamal-sparse-squares.pdf)
 
 ## Main result
 Let T(P) be the number of non-zero coefficients of a polynomial P, and f(k) = min{T(P²) : T(P) = k}
@@ -14,8 +14,7 @@ so f(k) ≤ (4√3 + o(1))√k. The previous best upper bound had exponent log 8
 
 The construction uses a non-trivial square root of 1 in the group ring ℚ[ℤ/Mℤ], lifted modulo (x^M − 1)².
 The number of terms of the resulting squares is determined exactly, which requires finding all integral
-points on an auxiliary elliptic curve. The same idea gives
-min{T(P^l) : T(P) = k} < l²√(2(l+1)k) + (l+1)l⁴ for every fixed l ≥ 2 and every k ≥ 2(l+1)l⁴.
+points on an auxiliary elliptic curve.
 
 ## How to cite
 ```bibtex
